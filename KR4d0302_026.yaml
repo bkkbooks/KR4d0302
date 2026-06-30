@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4d0302/krp/v1/juan/26
+seq: 26
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4d0302_WYG_026-1a, image: WYG1171/WYG1171-0476c.png}
+body:
+  text: 洺水集卷二十六宋程珌撰五言絶句小憩許由亭歷數河南去乾坤一草亭一亭猶是纍千古盡浮萍喬松風細吹吟鳳雷驚起蟄龍幾年卧空谷今日享真封嵗暮綵帖隃麋濕屠蘇琥珀濃夕陽猶臘日午夜已春風三月三日度白際黃尖敝峯名白際嶺名日望黃尖杪今登白際巔千山皆委地一臂獨擎天戊子正旦賀夀慈宫二首曙色浮丹栱春風暖禁街微瀾迷秀石纎草䕃新槐其二鳳駕回天仗鵷班集露門須㬰趍魏闕杲日正中暾粥罷飯已茶三啜隅中粥一盂陶然詠皇化安用東封書洺水集卷二十六
+  hash: sha256:1850a1837631c5bd893a0032ece6bb7e150908acc76ea6cf482a872dd0830f3a
+metadata:
+  title: 洺水集
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:03:25.482267'
+  juan_title: 卷二十六
+  source:
+    repository: kanripo
+    path: KR4d0302/KR4d0302_026.txt
+hash: sha256:a540efa33697962c2379b9192bb13e907321734e9d96d3cb880750e822e0d3fc
